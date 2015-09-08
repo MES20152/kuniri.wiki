@@ -1,7 +1,16 @@
+Creators
+========
+* Rodrigo Siqueira <rodrigosiqueiramelo@gmail.com>
+* Gustavo Jaruga <darksshades@hotmail.com>
+
 Developers
 ==========
 * Rodrigo Siqueira <rodrigosiqueiramelo@gmail.com>
 * Gustavo Jaruga <darksshades@hotmail.com>
+* Filipe Borges <filipe_bkc@yahoo.com.br>
+* João Paulo Ribeiro <johnnys.ribeiro@gmail.com>
+* Simião Carvalho <simiaosimis@gmail.com>
+* Thabata Helen <thabata.helen@gmail.com>
 
 Ideas, specifications and incentive
 ===================================
